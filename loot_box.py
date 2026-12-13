@@ -1,5 +1,5 @@
 import random
-items = ["Potion", "Scroll", "Gem"]
+items = ["Potion", "Scroll", "Gem", "Sword"]
 
 def open_box():
     gold = random.randint(20,100)
